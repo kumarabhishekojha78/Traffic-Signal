@@ -1,0 +1,11 @@
+[
+  {
+    "direction": "North",
+    "movement": "Straight",
+    "lanes": 2,
+    "demand": 600,
+    "weather": "Clear",
+    "roadwork": "No",
+    "emergency": false
+  }
+]
